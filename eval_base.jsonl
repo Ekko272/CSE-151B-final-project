@@ -1,0 +1,160 @@
+{"id": 3, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["5/8"], "preds": ["\\dfrac{5}{8}"]}
+{"id": 4, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["C"], "preds": ["C"]}
+{"id": 5, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["62.7777777777778", "335.927777777778", "604.67"], "preds": ["62.78", "335.93", "604.67"]}
+{"id": 7, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["1.44444444444444"], "preds": ["\\dfrac{13}{9}"]}
+{"id": 16, "ok": false, "n_correct": 1, "n_total": 2, "gold": ["atan(4.76)", "pi"], "preds": ["1.361", "3.142"]}
+{"id": 17, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["2*8*x", "2*8*x"], "preds": ["16x", "16x"]}
+{"id": 23, "ok": true, "n_correct": 4, "n_total": 4, "gold": ["B", "A", "B", "A"], "preds": ["B", "A", "B", "A"]}
+{"id": 36, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["2*pi/6", "0.7"], "preds": ["1.0472", "0.7"]}
+{"id": 47, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["9"], "preds": ["9"]}
+{"id": 53, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["C"], "preds": ["C"]}
+{"id": 55, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["6*e^(16*x)", "6"], "preds": ["6e^{16x}", "6"]}
+{"id": 60, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["38"], "preds": ["38"]}
+{"id": 69, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["D"], "preds": ["C"]}
+{"id": 97, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["301"], "preds": ["301"]}
+{"id": 102, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["6*10^6"], "preds": ["6 \\times 10^{6}"]}
+{"id": 110, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["E"], "preds": ["E"]}
+{"id": 112, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["F"], "preds": ["F"]}
+{"id": 113, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["14.115024216"], "preds": ["14.112"]}
+{"id": 116, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["420*0.18^n"], "preds": ["420 \\cdot (0.18)^n"]}
+{"id": 119, "ok": true, "n_correct": 4, "n_total": 4, "gold": ["C", "A", "A", "A"], "preds": ["C", "A", "A", "A"]}
+{"id": 138, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["E"], "preds": ["C"]}
+{"id": 151, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["0.564642473395035", "0.825335614909678", "0.684136808341692"], "preds": ["0.5646", "0.8253", "0.6841"]}
+{"id": 156, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["40.25", "45"], "preds": ["40.25", "45"]}
+{"id": 161, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["DECREASING", "4339144.29375749"], "preds": ["decreasing", "4339145"]}
+{"id": 175, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["G"], "preds": ["G"]}
+{"id": 179, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["23.0789659628024"], "preds": ["23.08"]}
+{"id": 192, "ok": true, "n_correct": 4, "n_total": 4, "gold": ["13", "49", "1E+06", "1"], "preds": ["13", "49", "1000000", "1"]}
+{"id": 199, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["250", "6"], "preds": ["250", "6"]}
+{"id": 202, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["5*1.75**x"], "preds": ["5(1.75)^x"]}
+{"id": 207, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["6", "A = 6*B^2", "294"], "preds": ["6", "6B^2", "294"]}
+{"id": 214, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["668.836+12.1593*x"], "preds": []}
+{"id": 220, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["81"], "preds": ["81"]}
+{"id": 228, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["I"], "preds": ["I"]}
+{"id": 243, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["16/9"], "preds": ["\\dfrac{16}{9}"]}
+{"id": 250, "ok": false, "n_correct": 1, "n_total": 4, "gold": ["-16.9799", "-3.85208", "6.56392", "B"], "preds": ["-16.81", "-4.02", "6.39", "B"]}
+{"id": 251, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["J"], "preds": ["J"]}
+{"id": 257, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["F"], "preds": ["F"]}
+{"id": 259, "ok": false, "n_correct": 0, "n_total": 10, "gold": ["+", "|5/[sqrt(29)]|", "-", "|-2|/[sqrt(29)]", "-", "|-2/5|", "-", "[sqrt(29)]/|-2|", "+", "[sqrt(29)]/|5|"], "preds": ["5", "\\sqrt{29}", "-2", "\\sqrt{29}", "-2", "5", "-\\sqrt{29}", "2", "\\sqrt{29}", "5"]}
+{"id": 273, "ok": true, "n_correct": 24, "n_total": 24, "gold": ["-119", "NO", "-17", "no", "-7", "no", "-2.42857142857143", "no", "-1", "no", "-0.142857142857143", "no", "0.142857142857143", "no", "1", "no", "2.42857142857143", "no", "7", "no", "17", "no", "119", "no"], "preds": ["-119", "no", "-17", "no", "-7", "no", "-2.428571", "no", "-1", "no", "-0.142857", "no", "0.142857", "no", "1", "no", "2.428571", "no", "7", "no", "17", "no", "119", "no"]}
+{"id": 277, "ok": false, "n_correct": 1, "n_total": 4, "gold": ["1.89716694364141", "(1.78661,infinity)", "0.0289031", "D"], "preds": ["2.56", "(1.79,\\infty)", "0.005", "D"]}
+{"id": 278, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["19.7745967126229", "26.2254032873771"], "preds": ["19.78", "26.22"]}
+{"id": 279, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["G"], "preds": ["F"]}
+{"id": 282, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["B"], "preds": ["B"]}
+{"id": 289, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["2789"], "preds": ["2789"]}
+{"id": 291, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["D"], "preds": []}
+{"id": 302, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["7.5"], "preds": ["7.5"]}
+{"id": 318, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["H"], "preds": ["G"]}
+{"id": 324, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["32*pi"], "preds": ["100.53"]}
+{"id": 327, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["1060"], "preds": ["1060"]}
+{"id": 328, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["-ln((20-14)/13)/0.02"], "preds": ["38.66"]}
+{"id": 330, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["B"], "preds": ["B"]}
+{"id": 353, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["C"], "preds": []}
+{"id": 361, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["G"], "preds": ["G"]}
+{"id": 366, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["8^14"], "preds": ["8^{14}"]}
+{"id": 380, "ok": false, "n_correct": 0, "n_total": 2, "gold": ["0.0144685", "0.0415504"], "preds": []}
+{"id": 382, "ok": false, "n_correct": 2, "n_total": 4, "gold": ["70", "C", "(3, 9)", "C"], "preds": ["3,9", "C", "70", "C", "3,9", "C"]}
+{"id": 414, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["23", "0.333333333333333", "0.212207"], "preds": ["23", "0.3333", "0.2122"]}
+{"id": 415, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["E", "D", "A"], "preds": ["E", "D", "A"]}
+{"id": 428, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["D"], "preds": ["D"]}
+{"id": 429, "ok": false, "n_correct": 2, "n_total": 3, "gold": ["8", "e^2", "growth"], "preds": ["8", "7.389", "growth"]}
+{"id": 432, "ok": false, "n_correct": 1, "n_total": 2, "gold": ["log10(W/w)", "10^(8.8-7.1)"], "preds": ["\\log10(W/w)", "50.12"]}
+{"id": 439, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["I"], "preds": ["I"]}
+{"id": 440, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["(0.314159, 0.942478, 1.5708, 2.19911, 2.82743, 3.45575, 4.08407, 4.71239, 5.34071, 5.96903)"], "preds": ["0.3142,0.9425,1.5708,2.1991,2.8274,3.4558,4.0841,4.7124,5.3407,5.9690"]}
+{"id": 452, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["13"], "preds": ["13"]}
+{"id": 469, "ok": false, "n_correct": 0, "n_total": 3, "gold": ["(-infinity,60]", "60", "[0,60]"], "preds": ["3.10x+35", "<=", "221", "60", "[0,60]"]}
+{"id": 472, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["8"], "preds": ["8"]}
+{"id": 474, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["E"], "preds": []}
+{"id": 476, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["31.1633+2.7126*x"], "preds": []}
+{"id": 482, "ok": false, "n_correct": 0, "n_total": 2, "gold": ["0.0017283950617284", "-100.123456790123"], "preds": ["578.5714", "57928.5714"]}
+{"id": 506, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["J"], "preds": ["J"]}
+{"id": 512, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["-13", "-13", "3"], "preds": ["-13", "-13", "3"]}
+{"id": 530, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["J"], "preds": ["J"]}
+{"id": 531, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["(x-1)*(x^2-2*x+1+4)*[x^2-(-4)*x+4+4]*(-1.275)"], "preds": ["-1.275x^5 - 1.275x^4 - 3.825x^3 + 1.275x^2 - 45.9x + 51"]}
+{"id": 532, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["B"], "preds": ["B"]}
+{"id": 569, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["H"], "preds": ["H"]}
+{"id": 573, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["D"], "preds": ["D"]}
+{"id": 577, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["D", "D", "A"], "preds": ["D", "D", "A"]}
+{"id": 578, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["770"], "preds": ["770"]}
+{"id": 581, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["2/9"], "preds": ["\\dfrac{2}{9}"]}
+{"id": 582, "ok": false, "n_correct": 0, "n_total": 3, "gold": ["7.6/100*x", "76.3/100*y", "455.4/100*z"], "preds": ["0.076", "0.763", "4.554"]}
+{"id": 593, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["H"], "preds": ["G"]}
+{"id": 622, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["141.694"], "preds": ["141.69"]}
+{"id": 625, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["D"], "preds": []}
+{"id": 627, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["C", "A"], "preds": ["C", "A"]}
+{"id": 640, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["4/9"], "preds": ["\\dfrac{4}{9}"]}
+{"id": 643, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["296"], "preds": ["296"]}
+{"id": 648, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["75.974*(1 + 0.3/100)^n", "75.974*((1 + 0.3/100)^(n-1))*(0.3/100)"], "preds": ["75.974 \\times (1.003)^n", "0.227922 \\times (1.003)^{n-1}"]}
+{"id": 658, "ok": true, "n_correct": 4, "n_total": 4, "gold": ["3", "11", "7", "15"], "preds": ["3", "11", "7", "15"]}
+{"id": 663, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["G"], "preds": ["G"]}
+{"id": 664, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["D", "A"], "preds": ["D", "A"]}
+{"id": 667, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["H"], "preds": ["H"]}
+{"id": 673, "ok": false, "n_correct": 4, "n_total": 5, "gold": ["0.424655", "552.6", "5.09382", "1.06", "0.144572"], "preds": ["0.4232", "552.6", "5.093", "1.060", "0.1446"]}
+{"id": 674, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["-3.33333333333333"], "preds": ["-\\dfrac{10}{3}"]}
+{"id": 676, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["G"], "preds": ["G"]}
+{"id": 678, "ok": true, "n_correct": 8, "n_total": 8, "gold": ["0.8", "0.55", "0.833333", "0.9", "0.76", "0.66", "0.6", "0.45"], "preds": ["0.8", "0.55", "0.833", "0.9", "0.76", "0.66", "0.6", "0.45"]}
+{"id": 685, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["H"], "preds": ["H"]}
+{"id": 694, "ok": false, "n_correct": 0, "n_total": 2, "gold": ["-0.000100632340* x+14.2363444745559", "11.6199036434809"], "preds": []}
+{"id": 696, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["1", "8"], "preds": ["1", "8"]}
+{"id": 704, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["B"], "preds": ["G"]}
+{"id": 705, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["H"], "preds": ["H"]}
+{"id": 719, "ok": false, "n_correct": 5, "n_total": 6, "gold": ["A", "C", "DG", "A", "D", "D"], "preds": ["A", "C", "D, G", "A", "D", "D"]}
+{"id": 721, "ok": false, "n_correct": 0, "n_total": 7, "gold": ["cos", "163", "327", "+", "sin", "163", "327"], "preds": ["0.93"]}
+{"id": 722, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["D", "D", "A"], "preds": ["D", "D", "A"]}
+{"id": 731, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["19", "95"], "preds": ["19", "95"]}
+{"id": 734, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["A"], "preds": []}
+{"id": 752, "ok": false, "n_correct": 6, "n_total": 7, "gold": ["AB", "AD", "DE", "CDE", "D", "AC", "B"], "preds": ["AB", "AD", "DE", "CDE", "D", "A,C", "B"]}
+{"id": 755, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["142", "8", "17.75"], "preds": ["142", "8", "17.75"]}
+{"id": 775, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["143.43119010619", "9.34840", "B"], "preds": ["143.43", "9.348", "B"]}
+{"id": 781, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["46.2", "462", "4620"], "preds": ["46.2", "462", "4620"]}
+{"id": 785, "ok": true, "n_correct": 4, "n_total": 4, "gold": ["17", "4", "25", "4"], "preds": ["17", "4", "25", "4"]}
+{"id": 786, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["H"], "preds": ["H"]}
+{"id": 789, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["7700"], "preds": ["7700"]}
+{"id": 790, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["F"], "preds": []}
+{"id": 791, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["C"], "preds": []}
+{"id": 798, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["20.93"], "preds": ["20.93"]}
+{"id": 812, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["B"], "preds": ["B"]}
+{"id": 818, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["7"], "preds": ["7"]}
+{"id": 827, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["CF"], "preds": ["C,F"]}
+{"id": 830, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["C"], "preds": ["B"]}
+{"id": 833, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["-17.5*sin(2*pi/6*t)+17.5"], "preds": ["17.5 - 17.5 \\sin\\left(\\frac{\\pi}{3} t\\right)"]}
+{"id": 835, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["7.78"], "preds": ["7.78"]}
+{"id": 859, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["C"], "preds": ["C"]}
+{"id": 864, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["9"], "preds": ["9"]}
+{"id": 869, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["700"], "preds": ["700"]}
+{"id": 873, "ok": true, "n_correct": 5, "n_total": 5, "gold": ["a*5", "a*10", "a*25", "a*10+25", "17*10"], "preds": ["5a", "10a", "25a", "10a + 25", "170"]}
+{"id": 888, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["1732.56079739141", "YES"], "preds": ["1732.56", "yes"]}
+{"id": 898, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["7/5"], "preds": ["1.4"]}
+{"id": 910, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["8.10183"], "preds": ["8.10"]}
+{"id": 911, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["576"], "preds": ["576"]}
+{"id": 921, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["79.7273", "82", "SKEWED LEFT"], "preds": ["79.727", "82", "SKEWED LEFT"]}
+{"id": 923, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["-4", "0.2", "-2"], "preds": ["-4", "0.2", "-2"]}
+{"id": 929, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["J"], "preds": ["J"]}
+{"id": 931, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["C", "A", "A"], "preds": ["C", "A", "A"]}
+{"id": 933, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["J"], "preds": []}
+{"id": 935, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["C"], "preds": ["C"]}
+{"id": 938, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["9*a+4*p", "7.9"], "preds": ["9a + 4p", "7.9"]}
+{"id": 949, "ok": false, "n_correct": 2, "n_total": 3, "gold": ["A", "D", "A"], "preds": ["D", "D", "A"]}
+{"id": 952, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["A"], "preds": ["A"]}
+{"id": 953, "ok": false, "n_correct": 0, "n_total": 2, "gold": ["0.144634", "0.25149"], "preds": ["0.145", "0.252"]}
+{"id": 959, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["F"], "preds": ["A"]}
+{"id": 960, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["480", "4800", "48000"], "preds": ["480", "4800", "48000"]}
+{"id": 973, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["C"], "preds": ["30682"]}
+{"id": 976, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["66.6614285714286"], "preds": ["68.86"]}
+{"id": 977, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["2*x*sqrt(6^2-x^2)/(2*x^2-6^2)"], "preds": ["\\frac{x \\sqrt{36 - x^2}}{x^2 - 18}"]}
+{"id": 984, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["H"], "preds": ["H"]}
+{"id": 1001, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["C"], "preds": []}
+{"id": 1004, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["E"], "preds": ["E"]}
+{"id": 1031, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["ACD"], "preds": ["A,C,D"]}
+{"id": 1043, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["E"], "preds": ["E"]}
+{"id": 1044, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["E"], "preds": ["E"]}
+{"id": 1045, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["C"], "preds": []}
+{"id": 1047, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["68.2"], "preds": ["68.2"]}
+{"id": 1049, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["(0.0144256271318742,0.255574372868126)"], "preds": ["0.0145,0.2555"]}
+{"id": 1072, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["E"], "preds": ["E"]}
+{"id": 1088, "ok": false, "n_correct": 2, "n_total": 3, "gold": ["D", "D", "A"], "preds": ["A", "D", "A"]}
+{"id": 1090, "ok": false, "n_correct": 0, "n_total": 1, "gold": ["5*sin(t)-5*cos(t)"], "preds": ["5\\sin(t)-5\\cos(t)"]}
+{"id": 1103, "ok": false, "n_correct": 0, "n_total": 14, "gold": ["0.923076923076923", "0.384615384615385", "-0.384615384615385", "0.923076923076923", "117^2*(16*x^2+9*y^2+-64*x+-162*y+793- 144)", "ellipse", "4.29009564959054", "5.0962295590173", "6.32528896579407", "9.98069351790578", "1", "(108/117)*x+(-45/117)*y - 2", "y+1", "y+1"], "preds": []}
+{"id": 1110, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["C"], "preds": ["C"]}
+{"id": 1116, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["A"], "preds": ["A"]}
+{"id": 1125, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["D", "D", "A"], "preds": ["D", "D", "A"]}

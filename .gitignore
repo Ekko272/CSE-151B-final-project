@@ -1,0 +1,16 @@
+# Provided data artifacts
+Data Fields.pdf
+README.txt
+
+# Logs
+*.log
+
+# CSVs (e.g. submission.csv)
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Training outputs (LoRA adapter, checkpoints)
+out/

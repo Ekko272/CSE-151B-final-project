@@ -1,0 +1,8 @@
+{"id": 3, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["5/8"], "preds": ["\\frac{5}{8}"]}
+{"id": 4, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["C"], "preds": ["C"]}
+{"id": 5, "ok": true, "n_correct": 3, "n_total": 3, "gold": ["62.7777777777778", "335.927777777778", "604.67"], "preds": ["62.78", "335.93", "604.67"]}
+{"id": 7, "ok": true, "n_correct": 1, "n_total": 1, "gold": ["1.44444444444444"], "preds": ["\\dfrac{13}{9}"]}
+{"id": 16, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["atan(4.76)", "pi"], "preds": ["1.364", "3.142"]}
+{"id": 17, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["2*8*x", "2*8*x"], "preds": ["16x", "16x"]}
+{"id": 23, "ok": true, "n_correct": 4, "n_total": 4, "gold": ["B", "A", "B", "A"], "preds": ["B", "A", "B", "A"]}
+{"id": 36, "ok": true, "n_correct": 2, "n_total": 2, "gold": ["2*pi/6", "0.7"], "preds": ["1.047", "0.7"]}
